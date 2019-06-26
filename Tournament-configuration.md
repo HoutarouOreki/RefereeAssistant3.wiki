@@ -1,6 +1,7 @@
 // very work in progress
 
 A tournament configuration is structured as follows:
+// lacks room name settings, todo
 ```
 tournament name
 do failed scores count? [yes/no]
