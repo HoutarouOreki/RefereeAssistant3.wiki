@@ -1,13 +1,16 @@
+
 // very work in progress, may be completely redone
 
-Tournament configuration files are placed inside `%APPDATA%/RefereeAssistant3/Tournaments/<tournamentFolder>`.
+Tournament configuration files are placed inside
+`%APPDATA%/RefereeAssistant3/Tournaments/<tournamentFolder>`.
 
 The folder is structured as presented:
 - `configuration.txt`
 - `stages.txt`
 - `teams.txt`
+
+`configuration.txt`
 ---
-The `configuration.txt` file is structured as follows:
 ```
 tournament name
 do failed scores count? [yes/no]
@@ -17,8 +20,8 @@ Example:
 osu! Asia Oceania Tournament
 yes
 ```
+`stages.txt`
 ---
-The `stages.txt` file:
 ```
 tournament stage name|||room name|||match proceedings parameters|||score required to win
 mappool
@@ -27,16 +30,13 @@ next stage name...
 ```
 Example:
 ```
-Group Stage|||Roll BL BW PW PL PW PL PW PL PW PL TB|||5
+Group Stage|||o!AOT: (TEAM1) vs (TEAM2)|||Roll BL BW PW PL PW PL PW PL PW PL TB|||5
 // todo
 ###
 Grand Finals|||Free1 Warm1 Warm2 Roll BL BW PW PL PW PL BL BW PW PL B1 PW PL PW PL PW TB|||7
 // todo
 ```
-***
-
-
-Parameter|Function
+Match script parameter|Function
 ---------|--
 WARMx       |`x` selects warmup
 Roll     |rolls happen
@@ -52,3 +52,15 @@ Capitalization doesn't matter.
 `1` is team 1 (red) and `2` is team 2 (blue).
 
 `W` is roll winner and `L` is the other team.
+
+`teams.txt`
+---
+```
+team name:captain,player2,player3,player4
+```
+example:
+```
+Team Red:Houtarou Oreki,Doge,Reddy
+WeHaveNoName:xxThomaSxx,Kujo Qtaro,Takumi_Fujiwara,Red
+SomeOtherTeam:corolla,james,Cookiezi,HDHR
+```
