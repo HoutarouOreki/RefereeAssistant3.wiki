@@ -2,7 +2,7 @@
 // very work in progress, may be completely redone
 
 Tournament configuration files are placed inside
-`%APPDATA%/RefereeAssistant3/Tournaments/<tournamentFolder>`.
+`%APPDATA%/RefereeAssistant3/tournaments/<tournamentFolder>`.
 
 The folder is structured as presented:
 - `configuration.txt`
@@ -24,17 +24,23 @@ yes
 ---
 ```
 tournament stage name|||room name|||match proceedings parameters|||score required to win
-mappool
+// mappool:
+MapCode|||MapId|||Map Artist - Title [Difficulty]|||Mod
+// repeat for each map
 ###
-next stage name...
+// repeat for each stage
 ```
 Example:
 ```
 Group Stage|||o!AOT: (TEAM1) vs (TEAM2)|||Roll BL BW PW PL PW PL PW PL PW PL TB|||5
-// todo
+NM1|||42352|||Lady Gaga - Bad Romance [Extra]|||NM
+HD1|||1070437|||Dave Rodgers - Deja Vu [Multi Track Drifting]|||HD
+FM1|||432783249|||Kansas - Carry on Wayward [Supernatural]|||FM
 ###
 Grand Finals|||Free1 Warm1 Warm2 Roll BL BW PW PL PW PL BL BW PW PL B1 PW PL PW PL PW TB|||7
-// todo
+NM1|||42352|||Lady Gaga - Bad Romance [Extra]|||NM
+HD1|||1070437|||Dave Rodgers - Deja Vu [Multi Track Drifting]|||HD
+FM1|||432783249|||Kansas - Carry on Wayward [Supernatural]|||FM
 ```
 Match script parameter|Function
 ---------|--
