@@ -1,6 +1,6 @@
 // very work in progress, may be completely redone
 
-Tournament configuration files are placed inside `%APPDATA%/RefereeAssistant3/Tournaments/<tournamentName>`.
+Tournament configuration files are placed inside `%APPDATA%/RefereeAssistant3/Tournaments/<tournamentFolder>`.
 
 The folder is structured as presented:
 - `configuration.txt`
