@@ -1,7 +1,6 @@
 // very work in progress
 
 A tournament configuration is structured as follows:
-// lacks room name settings, todo
 ```
 tournament name
 do failed scores count? [yes/no]
@@ -11,6 +10,9 @@ tournament stage name|||match proceedings parameters|||score required to win
 ###
 some custom functions (like penalties for being late, to do)
 ```
+
+// lacks room name settings, todo
+
 Example:
 ```
 osu! Asia Oceania Tournament
