@@ -30,6 +30,8 @@ MapCode|||MapId|||Map Artist - Title [Difficulty]|||Mod
 ###
 // repeat for each stage
 ```
+In the room name string, use `TEAM1` and `TEAM2` where a respective team's name should be placed.
+
 Example:
 ```
 Group Stage|||o!AOT: (TEAM1) vs (TEAM2)|||Roll BL BW PW PL PW PL PW PL PW PL TB|||5
@@ -44,7 +46,7 @@ FM1|||432783249|||Kansas - Carry on Wayward [Supernatural]|||FM
 ```
 Match script parameter|Function
 ---------|--
-WARMx       |`x` selects warmup
+WARMx    |`x` selects warmup
 Roll     |rolls happen
 Px       |`x` picks
 Bx       |`x` bans
