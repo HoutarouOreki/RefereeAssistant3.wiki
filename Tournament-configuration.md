@@ -1,27 +1,37 @@
-// very work in progress
+// very work in progress, may be completely redone
 
-A tournament configuration is structured as follows:
+Tournament configuration files are placed inside `%APPDATA%/RefereeAssistant3/Tournaments/<tournamentName>`.
+
+The folder is structured as presented:
+- `configuration.txt`
+- `stages.txt`
+- `teams.txt`
+---
+The `configuration.txt` file is structured as follows:
 ```
 tournament name
 do failed scores count? [yes/no]
-###
-tournament stage name|||match proceedings parameters|||score required to win
-// more stages
-###
-some custom functions (like penalties for being late, to do)
 ```
-
-// lacks room name settings, todo
-
 Example:
 ```
 osu! Asia Oceania Tournament
 yes
+```
+---
+The `stages.txt` file:
+```
+tournament stage name|||room name|||match proceedings parameters|||score required to win
+mappool
 ###
+next stage name...
+```
+Example:
+```
 Group Stage|||Roll BL BW PW PL PW PL PW PL PW PL TB|||5
-Grand Finals|||Free1 Warm1 Warm2 Roll BL BW PW PL PW PL BL BW PW PL B1 PW PL PW PL PW TB|||7
+// todo
 ###
-todo
+Grand Finals|||Free1 Warm1 Warm2 Roll BL BW PW PL PW PL BL BW PW PL B1 PW PL PW PL PW TB|||7
+// todo
 ```
 ***
 
