@@ -25,7 +25,7 @@ yes
 ```
 tournament stage name|||room name|||match proceedings parameters|||score required to win
 // mappool:
-MapCode|||MapId|||Map Artist - Title [Difficulty]|||Mod
+Map Mod|||difficulty id
 // repeat for each map
 ###
 // repeat for each stage
@@ -35,14 +35,14 @@ In the room name string, use `TEAM1` and `TEAM2` where a respective team's name 
 Example:
 ```
 Group Stage|||o!AOT: (TEAM1) vs (TEAM2)|||Roll BL BW PW PL PW PL PW PL PW PL TB|||5
-NM1|||42352|||Lady Gaga - Bad Romance [Extra]|||NM
-HD1|||1070437|||Dave Rodgers - Deja Vu [Multi Track Drifting]|||HD
-FM1|||432783249|||Kansas - Carry on Wayward [Supernatural]|||FM
+NM|||42352
+HD|||1070437
+FM|||432783249
 ###
 Grand Finals|||o!AOT: (TEAM1) vs (TEAM2)|||Free1 Warm1 Warm2 Roll BL BW PW PL PW PL BL BW PW PL B1 PW PL PW PL PW TB|||7
-NM1|||42352|||Lady Gaga - Bad Romance [Extra]|||NM
-HD1|||1070437|||Dave Rodgers - Deja Vu [Multi Track Drifting]|||HD
-FM1|||432783249|||Kansas - Carry on Wayward [Supernatural]|||FM
+NM|||42352
+HD|||1070437
+FM|||432783249
 ```
 Match script parameter|Function
 ---------|--
